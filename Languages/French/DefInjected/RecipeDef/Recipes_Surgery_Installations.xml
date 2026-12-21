@@ -3,163 +3,163 @@
   <!-- EN: install Arm -->
   <InstallNaturalArm.label>greffer un bras</InstallNaturalArm.label>
   <!-- EN: Installs Arm. -->
-  <InstallNaturalArm.description>Greffe un bras.</InstallNaturalArm.description>
+  <InstallNaturalArm.description>Greffer un bras sur un patient.</InstallNaturalArm.description>
   <!-- EN: Installing Arm. -->
-  <InstallNaturalArm.jobString>Greffe d'implantation d'un bras.</InstallNaturalArm.jobString>
+  <InstallNaturalArm.jobString>Procède à une greffe de bras.</InstallNaturalArm.jobString>
   <!-- EN: install Brain -->
   <InstallNaturalBrain.label>greffer un cerveau</InstallNaturalBrain.label>
   <!-- EN: Installs Brain. -->
-  <InstallNaturalBrain.description>Greffe un cerveau.</InstallNaturalBrain.description>
+  <InstallNaturalBrain.description>Greffer un cerveau sur un patient.</InstallNaturalBrain.description>
   <!-- EN: Installing Brain. -->
-  <InstallNaturalBrain.jobString>Greffe d'implantation d'un cerveau.</InstallNaturalBrain.jobString>
+  <InstallNaturalBrain.jobString>Procède à une greffe de cerveau.</InstallNaturalBrain.jobString>
   <!-- EN: install Clavicle -->
   <InstallNaturalClavicle.label>greffer une clavicule</InstallNaturalClavicle.label>
   <!-- EN: Installs Clavicle. -->
-  <InstallNaturalClavicle.description>Greffe une clavicle.</InstallNaturalClavicle.description>
+  <InstallNaturalClavicle.description>Greffer une clavicule sur un patient.</InstallNaturalClavicle.description>
   <!-- EN: Installing Clavicle. -->
-  <InstallNaturalClavicle.jobString>Greffe d'implantation d'une clavicule.</InstallNaturalClavicle.jobString>
+  <InstallNaturalClavicle.jobString>Procède à une greffe de clavicule.</InstallNaturalClavicle.jobString>
   <!-- EN: install Ear -->
   <InstallNaturalEar.label>greffer une oreille</InstallNaturalEar.label>
   <!-- EN: Installs Ear. -->
-  <InstallNaturalEar.description>Greffe une oreille.</InstallNaturalEar.description>
+  <InstallNaturalEar.description>Greffer une oreille sur un patient.</InstallNaturalEar.description>
   <!-- EN: Installing Ear. -->
-  <InstallNaturalEar.jobString>Greffe d'implantation d'une oreille.</InstallNaturalEar.jobString>
+  <InstallNaturalEar.jobString>Procède à une greffe d'oreille.</InstallNaturalEar.jobString>
   <!-- EN: install Eye -->
-  <InstallNaturalEye.label>greffer un oeil</InstallNaturalEye.label>
+  <InstallNaturalEye.label>greffer un œil</InstallNaturalEye.label>
   <!-- EN: Installs Eye. -->
-  <InstallNaturalEye.description>Greffe un oeil.</InstallNaturalEye.description>
+  <InstallNaturalEye.description>Greffer un œil sur un patient.</InstallNaturalEye.description>
   <!-- EN: Installing Eye. -->
-  <InstallNaturalEye.jobString>Greffe d'implantation d'un oeil.</InstallNaturalEye.jobString>
+  <InstallNaturalEye.jobString>Procède à une greffe d'œil.</InstallNaturalEye.jobString>
   <!-- EN: install Femur -->
   <InstallNaturalFemur.label>greffer un fémur</InstallNaturalFemur.label>
   <!-- EN: Installs Femur. -->
-  <InstallNaturalFemur.description>Greffe un fémur.</InstallNaturalFemur.description>
+  <InstallNaturalFemur.description>Greffer un fémur sur un patient.</InstallNaturalFemur.description>
   <!-- EN: Installing Femur. -->
-  <InstallNaturalFemur.jobString>Greffe d'implantation d'un fémur.</InstallNaturalFemur.jobString>
+  <InstallNaturalFemur.jobString>Procède à une greffe de fémur.</InstallNaturalFemur.jobString>
   <!-- EN: install Finger -->
   <InstallNaturalFinger.label>greffer un doigt</InstallNaturalFinger.label>
   <!-- EN: Installs Finger. -->
-  <InstallNaturalFinger.description>Greffe un doigt.</InstallNaturalFinger.description>
+  <InstallNaturalFinger.description>Greffer un doigt sur un patient.</InstallNaturalFinger.description>
   <!-- EN: Installing Finger. -->
-  <InstallNaturalFinger.jobString>Greffe d'implantation d'un doigt.</InstallNaturalFinger.jobString>
+  <InstallNaturalFinger.jobString>Procède à une greffe de doigt.</InstallNaturalFinger.jobString>
   <!-- EN: install Foot -->
   <InstallNaturalFoot.label>greffer un pied</InstallNaturalFoot.label>
   <!-- EN: Installs Foot. -->
-  <InstallNaturalFoot.description>Greffe un pied.</InstallNaturalFoot.description>
+  <InstallNaturalFoot.description>Greffer un pied sur un patient.</InstallNaturalFoot.description>
   <!-- EN: Installing Foot. -->
-  <InstallNaturalFoot.jobString>Greffe d'implantation d'un pied.</InstallNaturalFoot.jobString>
+  <InstallNaturalFoot.jobString>Procède à une greffe de pied.</InstallNaturalFoot.jobString>
   <!-- EN: install Hand -->
   <InstallNaturalHand.label>greffer une main</InstallNaturalHand.label>
   <!-- EN: Installs Hand. -->
-  <InstallNaturalHand.description>Greffe une main.</InstallNaturalHand.description>
+  <InstallNaturalHand.description>Greffer une main sur un patient.</InstallNaturalHand.description>
   <!-- EN: Installing Hand. -->
-  <InstallNaturalHand.jobString>Greffe d'implantation d'une main.</InstallNaturalHand.jobString>
+  <InstallNaturalHand.jobString>Procède à une greffe de main.</InstallNaturalHand.jobString>
   <!-- EN: install Head -->
   <InstallNaturalHead.label>greffer une tête</InstallNaturalHead.label>
   <!-- EN: Installs Head. -->
-  <InstallNaturalHead.description>Greffe une tête.</InstallNaturalHead.description>
+  <InstallNaturalHead.description>Greffer une tête sur un patient.</InstallNaturalHead.description>
   <!-- EN: Installing Head. -->
-  <InstallNaturalHead.jobString>Greffe d'implantation d'une tête.</InstallNaturalHead.jobString>
+  <InstallNaturalHead.jobString>Procède à une greffe de tête.</InstallNaturalHead.jobString>
   <!-- EN: install Humerus -->
   <InstallNaturalHumerus.label>greffer un humérus</InstallNaturalHumerus.label>
   <!-- EN: Installs Humerus. -->
-  <InstallNaturalHumerus.description>Greffe un humérus.</InstallNaturalHumerus.description>
+  <InstallNaturalHumerus.description>Greffer un humérus sur un patient.</InstallNaturalHumerus.description>
   <!-- EN: Installing Humerus. -->
-  <InstallNaturalHumerus.jobString>Greffe d'implantation d'un humérus.</InstallNaturalHumerus.jobString>
+  <InstallNaturalHumerus.jobString>Procède à une greffe d'humérus.</InstallNaturalHumerus.jobString>
   <!-- EN: install Jaw -->
   <InstallNaturalJaw.label>greffer une mâchoire</InstallNaturalJaw.label>
   <!-- EN: Installs Jaw. -->
-  <InstallNaturalJaw.description>Greffe une mâchoire.</InstallNaturalJaw.description>
+  <InstallNaturalJaw.description>Greffer une mâchoire sur un patient.</InstallNaturalJaw.description>
   <!-- EN: Installing Jaw. -->
-  <InstallNaturalJaw.jobString>Greffe d'implantation d'une mâchoire.</InstallNaturalJaw.jobString>
+  <InstallNaturalJaw.jobString>Procède à une greffe de mâchoire.</InstallNaturalJaw.jobString>
   <!-- EN: install Leg -->
   <InstallNaturalLeg.label>greffer une jambe</InstallNaturalLeg.label>
   <!-- EN: Installs Leg. -->
-  <InstallNaturalLeg.description>Greffe une jambe.</InstallNaturalLeg.description>
+  <InstallNaturalLeg.description>Greffer une jambe sur un patient.</InstallNaturalLeg.description>
   <!-- EN: Installing Leg. -->
-  <InstallNaturalLeg.jobString>Greffe d'implantation d'une jambe.</InstallNaturalLeg.jobString>
+  <InstallNaturalLeg.jobString>Procède à une greffe de jambe.</InstallNaturalLeg.jobString>
   <!-- EN: install Neck -->
   <InstallNaturalNeck.label>greffer un cou</InstallNaturalNeck.label>
   <!-- EN: Installs Neck. -->
-  <InstallNaturalNeck.description>Greffe un cou.</InstallNaturalNeck.description>
+  <InstallNaturalNeck.description>Greffer un cou sur un patient.</InstallNaturalNeck.description>
   <!-- EN: Installing Neck. -->
-  <InstallNaturalNeck.jobString>Greffe d'implantation d'un cou.</InstallNaturalNeck.jobString>
+  <InstallNaturalNeck.jobString>Procède à une greffe de cou.</InstallNaturalNeck.jobString>
   <!-- EN: install Nose -->
   <InstallNaturalNose.label>greffer un nez</InstallNaturalNose.label>
   <!-- EN: Installs Nose. -->
-  <InstallNaturalNose.description>Greffe un nez.</InstallNaturalNose.description>
+  <InstallNaturalNose.description>Greffer un nez sur un patient.</InstallNaturalNose.description>
   <!-- EN: Installing Nose. -->
-  <InstallNaturalNose.jobString>Greffe d'implantation d'un nez.</InstallNaturalNose.jobString>
+  <InstallNaturalNose.jobString>Procède à une greffe de nez.</InstallNaturalNose.jobString>
   <!-- EN: install Pelvis -->
   <InstallNaturalPelvis.label>greffer un bassin</InstallNaturalPelvis.label>
   <!-- EN: Installs Pelvis. -->
-  <InstallNaturalPelvis.description>Greffe un bassin.</InstallNaturalPelvis.description>
+  <InstallNaturalPelvis.description>Greffer un bassin sur un patient.</InstallNaturalPelvis.description>
   <!-- EN: Installing Pelvis. -->
-  <InstallNaturalPelvis.jobString>Greffe d'implantation d'un bassin.</InstallNaturalPelvis.jobString>
+  <InstallNaturalPelvis.jobString>Procède à une greffe de bassin.</InstallNaturalPelvis.jobString>
   <!-- EN: install Radius -->
   <InstallNaturalRadius.label>greffer un radius</InstallNaturalRadius.label>
   <!-- EN: Installs Radius. -->
-  <InstallNaturalRadius.description>Greffe un radius.</InstallNaturalRadius.description>
+  <InstallNaturalRadius.description>Greffer un radius sur un patient.</InstallNaturalRadius.description>
   <!-- EN: Installing Radius. -->
-  <InstallNaturalRadius.jobString>Greffe d'implantation d'un radius.</InstallNaturalRadius.jobString>
+  <InstallNaturalRadius.jobString>Procède à une greffe de radius.</InstallNaturalRadius.jobString>
   <!-- EN: install Ribcage -->
   <InstallNaturalRibcage.label>greffer une cage thoracique</InstallNaturalRibcage.label>
   <!-- EN: Installs Ribcage. -->
-  <InstallNaturalRibcage.description>Greffe une cage thoracique.</InstallNaturalRibcage.description>
+  <InstallNaturalRibcage.description>Greffer une cage thoracique sur un patient.</InstallNaturalRibcage.description>
   <!-- EN: Installing Ribcage. -->
-  <InstallNaturalRibcage.jobString>Greffe d'implantation d'une cage thoracique.</InstallNaturalRibcage.jobString>
+  <InstallNaturalRibcage.jobString>Procède à une greffe de cage thoracique.</InstallNaturalRibcage.jobString>
   <!-- EN: install Shoulder -->
   <InstallNaturalShoulder.label>greffer une épaule</InstallNaturalShoulder.label>
   <!-- EN: Installs Shoulder. -->
-  <InstallNaturalShoulder.description>Greffe une épaule.</InstallNaturalShoulder.description>
+  <InstallNaturalShoulder.description>Greffer une épaule sur un patient.</InstallNaturalShoulder.description>
   <!-- EN: Installing Shoulder. -->
-  <InstallNaturalShoulder.jobString>Greffe d'implantation d'une épaule.</InstallNaturalShoulder.jobString>
+  <InstallNaturalShoulder.jobString>Procède à une greffe d'épaule.</InstallNaturalShoulder.jobString>
   <!-- EN: install Skull -->
   <InstallNaturalSkull.label>greffer un crâne</InstallNaturalSkull.label>
   <!-- EN: Installs Skull. -->
-  <InstallNaturalSkull.description>Greffe un crâne.</InstallNaturalSkull.description>
+  <InstallNaturalSkull.description>Greffer un crâne sur un patient.</InstallNaturalSkull.description>
   <!-- EN: Installing Skull. -->
-  <InstallNaturalSkull.jobString>Greffe d'implantation d'un crâne.</InstallNaturalSkull.jobString>
+  <InstallNaturalSkull.jobString>Procède à une greffe de crâne.</InstallNaturalSkull.jobString>
   <!-- EN: install Spine -->
   <InstallNaturalSpine.label>greffer une colonne vertébrale</InstallNaturalSpine.label>
   <!-- EN: Installs Spine. -->
-  <InstallNaturalSpine.description>Greffe une colonne vertébrale.</InstallNaturalSpine.description>
+  <InstallNaturalSpine.description>Greffer une colonne vertébrale sur un patient.</InstallNaturalSpine.description>
   <!-- EN: Installing Spine. -->
-  <InstallNaturalSpine.jobString>Greffe d'implantation d'une colonne vertébrale.</InstallNaturalSpine.jobString>
+  <InstallNaturalSpine.jobString>Procède à une greffe de colonne vertébrale.</InstallNaturalSpine.jobString>
   <!-- EN: install Sternum -->
   <InstallNaturalSternum.label>greffer un sternum</InstallNaturalSternum.label>
   <!-- EN: Installs Sternum. -->
-  <InstallNaturalSternum.description>Greffe un sternum.</InstallNaturalSternum.description>
+  <InstallNaturalSternum.description>Greffer un sternum sur un patient.</InstallNaturalSternum.description>
   <!-- EN: Installing Sternum. -->
-  <InstallNaturalSternum.jobString>Greffe d'implantation d'un sternum.</InstallNaturalSternum.jobString>
+  <InstallNaturalSternum.jobString>Procède à une greffe de sternum.</InstallNaturalSternum.jobString>
   <!-- EN: install Stomach -->
   <InstallNaturalStomach.label>greffer un estomac</InstallNaturalStomach.label>
   <!-- EN: Installs Stomach. -->
-  <InstallNaturalStomach.description>Greffe un estomac.</InstallNaturalStomach.description>
+  <InstallNaturalStomach.description>Greffer un estomac sur un patient.</InstallNaturalStomach.description>
   <!-- EN: Installing Stomach. -->
-  <InstallNaturalStomach.jobString>Greffe d'implantation d'un estomac.</InstallNaturalStomach.jobString>
+  <InstallNaturalStomach.jobString>Procède à une greffe d'estomac.</InstallNaturalStomach.jobString>
   <!-- EN: install Tibia -->
   <InstallNaturalTibia.label>greffer un tibia</InstallNaturalTibia.label>
   <!-- EN: Installs Tibia. -->
-  <InstallNaturalTibia.description>Greffe un tibia.</InstallNaturalTibia.description>
+  <InstallNaturalTibia.description>Greffer un tibia sur un patient.</InstallNaturalTibia.description>
   <!-- EN: Installing Tibia. -->
-  <InstallNaturalTibia.jobString>Greffe d'implantation d'un tibia.</InstallNaturalTibia.jobString>
+  <InstallNaturalTibia.jobString>Procède à une greffe de tibia.</InstallNaturalTibia.jobString>
   <!-- EN: install Toe -->
   <InstallNaturalToe.label>greffer un orteil</InstallNaturalToe.label>
   <!-- EN: Installs Toe. -->
-  <InstallNaturalToe.description>Greffez un orteil.</InstallNaturalToe.description>
+  <InstallNaturalToe.description>Greffer un orteil sur un patient.</InstallNaturalToe.description>
   <!-- EN: Installing Toe. -->
-  <InstallNaturalToe.jobString>Greffe d'implantation d'un orteil.</InstallNaturalToe.jobString>
+  <InstallNaturalToe.jobString>Procède à une greffe d'orteil.</InstallNaturalToe.jobString>
   <!-- EN: install Torso -->
   <InstallNaturalTorso.label>greffer un torse</InstallNaturalTorso.label>
   <!-- EN: Installs Torso. -->
-  <InstallNaturalTorso.description>Greffe un torse.</InstallNaturalTorso.description>
+  <InstallNaturalTorso.description>Greffer un torse sur un patient.</InstallNaturalTorso.description>
   <!-- EN: Installing Torso. -->
-  <InstallNaturalTorso.jobString>Greffe d'implantation d'un torse.</InstallNaturalTorso.jobString>
+  <InstallNaturalTorso.jobString>Procède à une greffe de torse.</InstallNaturalTorso.jobString>
   <!-- EN: install Waist -->
   <InstallNaturalWaist.label>greffer une taille</InstallNaturalWaist.label>
   <!-- EN: Installs Waist. -->
-  <InstallNaturalWaist.description>Greffe une taille.</InstallNaturalWaist.description>
+  <InstallNaturalWaist.description>Greffer une taille sur un patient.</InstallNaturalWaist.description>
   <!-- EN: Installing Waist. -->
-  <InstallNaturalWaist.jobString>Greffe d'implantation d'une taille.</InstallNaturalWaist.jobString>
+  <InstallNaturalWaist.jobString>Procède à une greffe de taille.</InstallNaturalWaist.jobString>
 </LanguageData>
